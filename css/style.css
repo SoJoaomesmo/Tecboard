@@ -49,6 +49,7 @@ section a {
   padding: 20px 64px;
   font-weight: 500;
   margin: 6vh 0px;
+  justify-self: center;
 }
 
 section a:hover {
